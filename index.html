@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PurrkyVT</title>
+    <meta name="description" content="PurrkyVT – Femboy Voiceactor and VTuber">
+    <meta property="og:title" content="PurrkyVT">
+    <meta property="og:description" content="PurrkyVT – Femboy Voiceactor and VTuber">
+    <link rel="icon" type="image/png" href="https://avatars.githubusercontent.com/u/371339028?v=4">
+    <link rel="apple-touch-icon" href="https://avatars.githubusercontent.com/u/371339028?v=4">
+    <meta name="theme-color" content="#3a2273">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/variables.css?v=15">
+    <link rel="stylesheet" href="css/base.css?v=16">
+    <link rel="stylesheet" href="css/layout.css?v=16">
+    <link rel="stylesheet" href="css/components.css?v=17">
+</head>
+<body>
+    <div id="bg-frames" class="bg-frames" aria-hidden="true"></div>
+
+    <div id="overlay" class="overlay">
+        <button type="button" id="enter-button" class="overlay__button" data-bar-surface>Click here!</button>
+    </div>
+
+    <div id="site" class="site is-hidden">
+        <header class="site-header">
+            <div class="bar-frames" data-bar-frames aria-hidden="true"></div>
+            <div class="site-header__brand">
+                <h1 class="site-title" id="site-title">
+                    <img class="site-title__logo" id="site-logo" src="assets/logo.png" alt="" width="594" height="192">
+                    <span class="site-title__text" id="site-title-text">PurrkyVT</span>
+                </h1>
+                <p class="site-subtitle" id="site-subtitle"></p>
+            </div>
+            <div class="site-header__right">
+                <a class="corner-link" id="corner-link" href="" target="_blank" rel="noopener noreferrer"></a>
+            </div>
+        </header>
+
+        <main class="site-main">
+            <section id="home">
+                <article class="about card" data-bar-surface>
+                    <img class="about__avatar" id="about-avatar" src="https://avatars.githubusercontent.com/u/371339028?v=4" alt="Profilbild" width="140" height="140">
+                    <h2 class="about__title">Aboutme</h2>
+                    <p class="about__text">Femboy Voiceactor and VTuber</p>
+                </article>
+                <ul id="social-links" class="social-links" aria-label="Social media"></ul>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <div class="bar-frames" data-bar-frames aria-hidden="true"></div>
+            <p>© <span id="footer-year"></span> PurrkyVT</p>
+        </footer>
+        <aside id="music-player" class="music-player card" data-bar-surface aria-label="Music player">
+            <div class="music-player__head">
+                <span class="music-player__badge" data-music-badge></span>
+                <div class="music-player__title" data-music-title>
+                    <span class="music-player__title-text" data-music-title-text>Loading music...</span>
+                </div>
+                <button type="button" class="music-btn music-btn--small" data-music-collapse aria-label="Minimize player"></button>
+            </div>
+            <div class="music-player__progress" data-music-progress role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="music-player__fill" data-music-fill></div>
+            </div>
+            <div class="music-player__controls">
+                <button type="button" class="music-btn" data-music-previous aria-label="Previous song"></button>
+                <button type="button" class="music-btn music-btn--play" data-music-play aria-label="Play"></button>
+                <button type="button" class="music-btn" data-music-next aria-label="Random next song"></button>
+                <span class="music-player__time" data-music-time>0:00 / 0:00</span>
+            </div>
+            <div class="music-player__volume">
+                <button type="button" class="music-btn music-btn--small" data-music-mute aria-label="Mute"></button>
+                <input type="range" class="music-player__slider" data-music-volume min="0" max="1" step="0.01" value="0.6" aria-label="Volume">
+            </div>
+        </aside>
+        <button type="button" id="music-open" class="music-open is-hidden" data-bar-surface aria-label="Open music player"></button>
+    </div>
+
+    <noscript><p class="noscript">This page needs JavaScript to show its content.</p></noscript>
+    <script type="module" src="js/main.js?v=17"></script>
+</body>
+</html>
